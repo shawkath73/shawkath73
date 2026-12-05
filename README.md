@@ -1,10 +1,10 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a3d62,100:00BFFF&height=200&section=header&text=Muhammed%20Shawkath%20V%20I&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Kerala%2C%20India&descSize=16&descAlignY=58&descColor=a0c4ff" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a3d62,100:00BFFF&height=200&section=header&text=Muhammed%20Shawkath%20V%20I&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%EF%BC%86%20AI%20Developer%20%7C%20Kerala%2C%20India&descSize=16&descAlignY=58&descColor=a0c4ff" />
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Full+Stack+Developer+%7C+Kerala%2C+India;React+%7C+TypeScript+%7C+Flask+%7C+MongoDB;Building+from+UI+to+ML+pipelines;Always+learning.+Always+shipping.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Full+Stack+%26+AI+Developer+%7C+Kerala%2C+India;Python+%7C+React+%7C+TypeScript+%7C+FastAPI;Building+AI+Agents+%26+Intelligent+Applications;Machine+Learning+%7C+Computer+Vision+%7C+Bioinformatics)](https://git.io/typing-svg)
 
 </div>
 
@@ -16,9 +16,9 @@
 
 ```yaml
 Name     : Muhammed Shawkath V I
-Role     : Full Stack Developer
+Role     : Full-Stack & AI Developer
 Location : Kerala, India
-Focus    : React · TypeScript · Flask · MongoDB · ML
+Focus    : Python · React · TypeScript · FastAPI · AI Agents · Machine Learning
 Site     : shawkath-dev.vercel.app
 Status   : Open to internships & collaborations
 ```
@@ -48,8 +48,8 @@ Status   : Open to internships & collaborations
 |  |  |  |  |  |  |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | <img src="https://skillicons.dev/icons?i=react" width="48"/><br>React | <img src="https://skillicons.dev/icons?i=nextjs" width="48"/><br>Next.js | <img src="https://skillicons.dev/icons?i=ts" width="48"/><br>TypeScript | <img src="https://skillicons.dev/icons?i=js" width="48"/><br>JavaScript | <img src="https://skillicons.dev/icons?i=html" width="48"/><br>HTML5 | <img src="https://skillicons.dev/icons?i=css" width="48"/><br>CSS3 |
-| <img src="https://skillicons.dev/icons?i=tailwind" width="48"/><br>Tailwind | <img src="https://skillicons.dev/icons?i=python" width="48"/><br>Python | <img src="https://skillicons.dev/icons?i=flask" width="48"/><br>Flask | <img src="https://skillicons.dev/icons?i=mongodb" width="48"/><br>MongoDB | <img src="https://skillicons.dev/icons?i=mysql" width="48"/><br>MySQL | <img src="https://skillicons.dev/icons?i=git" width="48"/><br>Git |
-| <img src="https://skillicons.dev/icons?i=github" width="48"/><br>GitHub | <img src="https://skillicons.dev/icons?i=figma" width="48"/><br>Figma | <img src="https://skillicons.dev/icons?i=vscode" width="48"/><br>VS Code | <img src="https://skillicons.dev/icons?i=bootstrap" width="48"/><br>Bootstrap | <img src="https://skillicons.dev/icons?i=opencv" width="48"/><br>OpenCV | <img src="https://skillicons.dev/icons?i=sklearn" width="48"/><br>Scikit-Learn |
+| <img src="https://skillicons.dev/icons?i=tailwind" width="48"/><br>Tailwind CSS | <img src="https://skillicons.dev/icons?i=python" width="48"/><br>Python | <img src="https://skillicons.dev/icons?i=fastapi" width="48"/><br>FastAPI | <img src="https://skillicons.dev/icons?i=flask" width="48"/><br>Flask | <img src="https://skillicons.dev/icons?i=postgres" width="48"/><br>PostgreSQL | <img src="https://skillicons.dev/icons?i=mongodb" width="48"/><br>MongoDB |
+| <img src="https://skillicons.dev/icons?i=pytorch" width="48"/><br>PyTorch | <img src="https://skillicons.dev/icons?i=opencv" width="48"/><br>OpenCV | <img src="https://skillicons.dev/icons?i=sklearn" width="48"/><br>Scikit-Learn | <img src="https://skillicons.dev/icons?i=docker" width="48"/><br>Docker | <img src="https://skillicons.dev/icons?i=git" width="48"/><br>Git | <img src="https://skillicons.dev/icons?i=github" width="48"/><br>GitHub |
 
 </div>
 
